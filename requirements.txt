@@ -1,7 +1,5 @@
-```text
 streamlit
 scikit-learn==1.8.0
 numpy==2.5.1
 pandas==3.0.5
-joblib
-```
+joblib==1.5.3
