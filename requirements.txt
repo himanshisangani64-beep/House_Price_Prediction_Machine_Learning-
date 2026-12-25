@@ -1,7 +1,7 @@
+```text
 streamlit
-pandas
-numpy
-matplotlib
-seaborn
-scikit-learn
+scikit-learn==1.8.0
+numpy==2.5.1
+pandas==3.0.5
 joblib
+```
