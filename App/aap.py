@@ -14,7 +14,7 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 pkl_path = os.path.join(BASE_DIR, "Notebook", "House_Price.pkl")
 
 # Dataset Path
-df_path = os.path.join(BASE_DIR, "Dataset", "house_price.csv")
+df_path = os.path.join(BASE_DIR, "DataSet", "house_price.csv")
 
 # Load Model
 df1 = joblib.load(pkl_path)
