@@ -7,18 +7,24 @@ import os
 st.set_page_config(page_title="House Price Prediction", layout="wide")
 
 
-# Load Data
+# Main Project Directory
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-df1 = joblib.load( os.path.join(BASE_DIR, "Notebook", "House_Price.pkl"))
+# Model Path
+pkl_path = os.path.join(BASE_DIR, "Notebook", "House_Price.pkl")
+
+# Dataset Path
+df_path = os.path.join(BASE_DIR, "Dataset", "house_price.csv")
+
+# Load Model
+df1 = joblib.load(pkl_path)
 
 model = df1["Model"]
-Feauter = df1["features"]
+features = df1["features"]
 Encoder = df1["Encoder"]
 
-
-data_path = "../Dataset/"
-df = pd.read_csv(data_path + "house_price.csv")
+# Load Dataset
+df = pd.read_csv(df_path)
 
 
 
@@ -67,7 +73,7 @@ if Submit:
         Parking_Spaces,
         Lift,
         Security
-    ]],columns=Feauter)
+    ]],columns=features)
 
     # Encoder
     for i , j in Encoder.items():
