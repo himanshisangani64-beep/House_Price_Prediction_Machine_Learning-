@@ -1,15 +1,16 @@
 import streamlit as st   
 import pandas as pd   
 import joblib
-
+import os
 
 #Page
 st.set_page_config(page_title="House Price Prediction", layout="wide")
 
 
 # Load Data
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-df1 = joblib.load("D:/All_Project_Data/5)ML_PROJECTS/House Price Prediction/Notebook/House_Price.pkl")
+df1 = joblib.load( os.path.join(BASE_DIR, "Notebook", "House_Price.pkl"))
 
 model = df1["Model"]
 Feauter = df1["features"]
