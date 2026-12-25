@@ -51,7 +51,7 @@ An interactive Streamlit interface allows users to enter property details and ge
 
 Experience the interactive Machine Learning application and predict estimated house prices by entering property-related details.
 
-🔗 **[Click Here to Launch Live Application]([YOUR_STREAMLIT_APP_URL](https://8gtdnh9nn7s7h9gxsfx6xv.streamlit.app/))**
+🔗 **[Click Here to Launch Live Application](https://8gtdnh9nn7s7h9gxsfx6xv.streamlit.app/)**
 
 **Deployment Platform:** Streamlit Community Cloud
 
